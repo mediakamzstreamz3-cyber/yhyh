@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "larpclient",
+  "version": "1.0.0",
+  "name": "Larp Client",
+  "environment": "client",
+  "entrypoints": { "client": ["larp.LarpClient"] },
+  "mixins": ["larp.mixins.json"],
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
